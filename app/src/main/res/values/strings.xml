@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">FilmGrades</string>
+    <string name="film_name">Name</string>
+    <string name="medium_grade">Grade</string>
+    <string name="no_films_descritpion">There are no films.</string>
+    <string name="back">Back</string>
+    <string name="calculate_grade">Calculate Grade</string>
+    <string name="edit_film">Edit Film</string>
+    <string name="grade_result">Grade Result</string>
+    <string name="add_film">Add Film</string>
+    <string name="update">Update</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="round_up_tip">Round up Tip</string>
+</resources>
